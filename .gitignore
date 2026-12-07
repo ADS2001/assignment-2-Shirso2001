@@ -1,0 +1,36 @@
+# Tests
+/tests/run_dbs/**
+/private/
+/query-runner-venv/
+
+__pycache__
+~$*
+
+lib/**
+lib/*
+
+## Windows Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## OSX
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+.apdisk
+
+## Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+.env/
+.ENV/
+__pypackages__/

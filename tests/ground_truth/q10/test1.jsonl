@@ -1,0 +1,25 @@
+{"yearMonth": "2024-10", "pid": 201, "name": "Smartphone", "hotness": 5}
+{"yearMonth": "2024-10", "pid": 204, "name": "Bookcase", "hotness": 5}
+{"yearMonth": "2024-10", "pid": 205, "name": "Toy Car", "hotness": 5}
+{"yearMonth": "2024-10", "pid": 206, "name": "Headphones", "hotness": 5}
+{"yearMonth": "2024-11", "pid": 204, "name": "Bookcase", "hotness": 5}
+{"yearMonth": "2024-11", "pid": 209, "name": "Coffee Maker", "hotness": 5}
+{"yearMonth": "2024-12", "pid": 204, "name": "Bookcase", "hotness": 5}
+{"yearMonth": "2024-12", "pid": 205, "name": "Toy Car", "hotness": 5}
+{"yearMonth": "2024-12", "pid": 206, "name": "Headphones", "hotness": 5}
+{"yearMonth": "2024-12", "pid": 209, "name": "Coffee Maker", "hotness": 5}
+{"yearMonth": "2025-05", "pid": 201, "name": "Smartphone", "hotness": 3}
+{"yearMonth": "2025-06", "pid": 201, "name": "Smartphone", "hotness": 5}
+{"yearMonth": "2025-06", "pid": 202, "name": "Laptop", "hotness": 5}
+{"yearMonth": "2025-06", "pid": 203, "name": "Tablet", "hotness": 5}
+{"yearMonth": "2025-07", "pid": 201, "name": "Smartphone", "hotness": 10}
+{"yearMonth": "2025-07", "pid": 204, "name": "Bookcase", "hotness": 5}
+{"yearMonth": "2025-07", "pid": 206, "name": "Headphones", "hotness": 5}
+{"yearMonth": "2025-07", "pid": 207, "name": "Smartwatch", "hotness": 5}
+{"yearMonth": "2025-07", "pid": 208, "name": "Camera", "hotness": 5}
+{"yearMonth": "2025-08", "pid": 201, "name": "Smartphone", "hotness": 21}
+{"yearMonth": "2025-08", "pid": 206, "name": "Headphones", "hotness": 10}
+{"yearMonth": "2025-08", "pid": 202, "name": "Laptop", "hotness": 7}
+{"yearMonth": "2025-09", "pid": 201, "name": "Smartphone", "hotness": 24}
+{"yearMonth": "2025-09", "pid": 204, "name": "Bookcase", "hotness": 10}
+{"yearMonth": "2025-09", "pid": 202, "name": "Laptop", "hotness": 6}

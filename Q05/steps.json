@@ -1,0 +1,23 @@
+{
+    "agent": "na",
+    "steps": [
+        {
+            "thought": "Identify tables",
+            "action": "we need counts every add2cart product that is abonded in a session with no payment. Tbales: add2cart, payment, products",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Seperate unpaid sessions",
+            "action": "unpaid_sessions = DISTINCT (cid, sessionNo) from add2cart EXCEPT DISTINCT (cid, sessionNo) from payment",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Use AGGREGATE COUNT",
+            "action": "Join add2cart with unpaid_sessions and products, GROUP BY a.pid, p.name, and use LIMIT 5",
+            "actionResponse": "na",
+            "observation": "na"
+        }
+    ]
+}

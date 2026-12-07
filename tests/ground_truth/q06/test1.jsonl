@@ -1,0 +1,12 @@
+{"cid": 101, "name": "John Smith", "conversion_rate": 0.5}
+{"cid": 102, "name": "Jane Doe", "conversion_rate": 0.5}
+{"cid": 103, "name": "Alice Johnson", "conversion_rate": 0.5}
+{"cid": 104, "name": "Bob Brown", "conversion_rate": 0.5}
+{"cid": 105, "name": "Charlie Davis", "conversion_rate": 0.5}
+{"cid": 106, "name": "Eve Adams", "conversion_rate": 1.0}
+{"cid": 107, "name": "Oscar Martinez", "conversion_rate": 0.0}
+{"cid": 108, "name": "Gary White", "conversion_rate": null}
+{"cid": 109, "name": "Helen Taylor", "conversion_rate": 0.0}
+{"cid": 110, "name": "Sam Wilson", "conversion_rate": 1.0}
+{"cid": 111, "name": "Jack Reed", "conversion_rate": null}
+{"cid": 112, "name": "Ian Lee", "conversion_rate": null}

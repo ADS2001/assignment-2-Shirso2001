@@ -1,0 +1,23 @@
+{
+    "agent": "na",
+    "steps": [
+        {
+            "thought": "Identity tables to use",
+            "action": "tables: customers, add2cart, payment",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Checked again to find Viewed Product is also required",
+            "action": "new tables: customers, viewedProduct add2cart, payment",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Think of query to project all customer who with Viewed or Added2cart without Payment",
+            "action": "Cutomers with viewedProduct and add2cart combined except(or minus) those who made payment",
+            "actionResponse": "na",
+            "observation": "na"
+        }
+    ]
+}

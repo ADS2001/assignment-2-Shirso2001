@@ -1,0 +1,23 @@
+{
+    "agent": "na",
+    "steps": [
+        {
+            "thought": "Identify what we need",
+            "action": "We only need orderlines and products",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "We join products and orderlines",
+            "action": "JOIN products ON products.pid = orderlines.pid, gorup by ono",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "We need a conditon to fufil the query requirements",
+            "action": "use HAVE with COUNT and LOWER for case insenstivity. Dive SUM by COUNT for finding percent and compare with 0.5",
+            "actionResponse": "na",
+            "observation": "na"
+        }
+    ]
+}

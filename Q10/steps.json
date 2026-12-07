@@ -1,0 +1,23 @@
+{
+    "agent": "na",
+    "steps": [
+        {
+            "thought": "We need all parameters from product_stats along with hotness as new parameter",
+            "action": "SELECT ps.yearMonth, ps.pid, ps.name, (ps.view_cnt + ps.add_cnt + 3 * ps.order_cnt) AS hotness FROM product_stats AS ps",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "For each row, we that predicate that counts how many other rows in the same month have a higher score",
+            "action": "WHERE (SELECT COUNT(*) FROM product_stats AS ps2 WHERE ps2.yearMonth = ps.yearMonth AND (ps2.view_cnt + ps2.add_cnt + 3 * ps2.order_cnt) > (ps.view_cnt + ps.add_cnt + 3 * ps.order_cnt)) < 3",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Need to order it correctly",
+            "action": "ORDER BY ps.yearMonth, hotness DESC, ps.pid;",
+            "actionResponse": "na",
+            "observation": "na"
+        }
+    ]
+}

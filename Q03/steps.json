@@ -1,0 +1,23 @@
+{
+    "agent": "na",
+    "steps": [
+        {
+            "thought": "Identify related tables",
+            "action": "tables: add2cart",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Get three seperate add2cart data",
+            "action": "call add2cart 3 different times but with different timestamps",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "Set time condtion",
+            "action": "datetime('now','-30 days')",
+            "actionResponse": "na",
+            "observation": "na"
+        }
+    ]
+}

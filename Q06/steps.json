@@ -1,0 +1,17 @@
+{
+    "agent": "na",
+    "steps": [
+        {
+            "thought": "We need conversion_rate = (#DISTINCT checkout sessions) / (#DISTINCT add-to-cart sessions) per customer",
+            "action": "so we should use 1.0* as float and multiply it with COUNT(*) checkout / COUNT(*) add2cart for conversion_rate",
+            "actionResponse": "na",
+            "observation": "na"
+        },
+        {
+            "thought": "We should order it and project  customers.cid, customers.name, conversion_rate",
+            "action": "Use ORDER BY cid and SELECT customers.cid, customers.name, conversion_rate",
+            "actionResponse": "na",
+            "observation": "na"
+        }
+    ]
+}

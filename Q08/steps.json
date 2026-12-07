@@ -1,0 +1,28 @@
+{
+    "agent": "ChatGPT",
+    "steps": [
+        {
+            "thought": "prompt how to change timestamp to minutes",
+            "action": "I have timestamp and want to convert it to minutes for sqlite3. This is for a assignemnt using the database:
+            customers(cid, name, email)
+            products(pid, name, category, price, stock_count, descr)
+            creditCards(cno, holder_name, expiry)
+            orders(ono, odate, shipping_address)
+            orderlines(ono, lineNo, pid, qty, uprice, discount)
+            sessions(cid, sessionNo, start_time, end_time)
+            orderSessions(ono, cid, sessionNo)  --an order may be associated to a session
+            activities(cid, sessionNo, ts)
+            viewedProduct(cid, sessionNo, ts, pid) --ts is the timestamp
+            search(cid, sessionNo, ts, query)
+            add2cart(cid, sessionNo, ts, pid)
+            checkout(cid, sessionNo, ts)
+            payment(cid, sessionNo, ts, cno)",
+            "actionResponse": "Here are the SQLite3 patterns you actually need. Pick the one that matches your use case.
+            Using julianday (gives the classic floating artifacts your assignment expects)
+            (julianday(end_time) - julianday(start_time)) * 24.0 * 60.0 AS minutes
+            -- Using strftime('%J') (Julian day as string) + CAST to REAL
+            (CAST(strftime('%J', end_time) AS REAL) - CAST(strftime('%J', start_time) AS REAL)) * 24.0 * 60.0 AS minutes",
+            "observation": "I will use the second one"
+        }
+    ]
+}

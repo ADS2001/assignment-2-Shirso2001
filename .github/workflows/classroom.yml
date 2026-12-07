@@ -1,0 +1,149 @@
+name: Tests
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-22.04
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v5
+
+      - name: setup python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: install python packages
+        run: |
+          python3 -m pip install --upgrade pip
+          python3 -m pip install sqlparse==0.5.3
+          python3 -m pip install SQLAlchemy==2.0.43
+
+
+      - name: test q01
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 1
+
+
+      - name: test q02
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 2
+
+
+      - name: test q03
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 3
+
+
+      - name: test q04
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 4
+
+
+      - name: test q05
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 5
+
+
+      - name: test q06
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 6
+
+
+      - name: test q07
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 7
+
+
+      - name: test q08
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 8
+
+
+      - name: test q09
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 9
+
+
+      - name: test q10
+        if: always()
+        run: |
+          sh tests/bin/run_query.sh 10
+
+
+
+
+
+
+      - name: test steps01
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 1
+
+
+      - name: test steps02
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 2
+
+
+      - name: test steps03
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 3
+
+
+      - name: test steps04
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 4
+
+
+      - name: test steps05
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 5
+
+
+      - name: test steps06
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 6
+
+
+      - name: test steps07
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 7
+
+
+      - name: test steps08
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 8
+
+
+      - name: test steps09
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 9
+
+
+      - name: test steps10
+        if: always()
+        run: |
+          sh tests/bin/run_steps.sh 10

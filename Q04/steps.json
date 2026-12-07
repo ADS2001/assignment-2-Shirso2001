@@ -1,0 +1,35 @@
+{
+  "agent": "na",
+  "steps": [
+    {
+      "thought": "Identify Tables",
+      "action": "Use add2cart for what was added, orderSessions to link sessions to orders, orderlines for purchased products, and customers for the name",
+      "actionResponse": "na",
+      "observation": "na"
+    },
+    {
+      "thought": "Define abandonment",
+      "action": "A product is abandoned if it was added in a session but that same session has no orderline for that product",
+      "actionResponse": "na",
+      "observation": "na"
+    },
+    {
+      "thought": "Join conditions",
+      "action": "orderSessions.cid = add2cart.cid AND orderSessions.sessionNo = add2cart.sessionNo; orderlines.ono = orderSessions.ono; customers.cid = add2cart.cid",
+      "actionResponse": "na",
+      "observation": "na"
+    },
+    {
+      "thought": "Write SQL",
+      "action": "select distinct a.pid, a.cid, c.name from add2cart a join customers c on c.cid = a.cid where not exists (select 1 from orderSessions os join orderlines ol on ol.ono = os.ono where os.cid = a.cid and os.sessionNo = a.sessionNo and ol.pid = a.pid);",
+      "actionResponse": "na",
+      "observation": "na"
+    },
+    {
+      "thought": "Check against  test",
+      "action": "Run on test1.db and compare rows to the expected list for Q04",
+      "actionResponse": "na",
+      "observation": "na"
+    }
+  ]
+}
